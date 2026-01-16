@@ -25,7 +25,7 @@ clean:
 	rm -rf $(BUILD_DIR)/$(TARGET)
 
 format:
-	clang-format  -i -style=file:../materials/linters/.clang-format *.c **/*.c **/*.h
+	clang-format  -i -style=file:Google *.c **/*.c **/*.h
 	 
 leaks: 
 	leaks -atExit -- $(BUILD_DIR)/$(TARGET)
